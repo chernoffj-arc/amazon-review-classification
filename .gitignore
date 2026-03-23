@@ -1,0 +1,48 @@
+# Data files
+data/
+*.csv
+*.json
+*.jpg
+*.jpeg
+*.png
+*.h5
+*.hdf5
+
+# Model checkpoints
+*.pt
+*.pth
+*.pkl
+*.ckpt
+checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Colab
+.config/
+sample_data/
